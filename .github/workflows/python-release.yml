@@ -9,6 +9,8 @@ permissions:
 
 jobs:
   release:
+    # Only the upstream repository publishes to PyPI; forks release on GitHub only.
+    if: github.repository == 'labd/django-cognito-jwt'
     runs-on: ubuntu-latest
     environment:
       name: pypi
