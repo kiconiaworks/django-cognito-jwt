@@ -550,7 +550,7 @@ wheels = [
 
 [[package]]
 name = "django-cognito-jwt"
-version = "1.0.0"
+version = "1.0.1"
 source = { editable = "." }
 dependencies = [
     { name = "cryptography" },
